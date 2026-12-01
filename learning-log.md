@@ -9,3 +9,8 @@
 - Revised for Monday's exams (30 Nov); Apna study session and German Lesson 2 both moved to Tuesday 1 Dec.
 - Opened a Fiverr seller account himself; it was permanently suspended at signup for "irregular account activity" (automatic flag). An appeal draft was prepared, to send after the exam.
 - Reviewed CV-based job options (web-dev internships, n8n/AI automation gigs, design gigs) and LinkedIn alternatives; verified the Gemini Pro 3-month offer as real and Bangladesh-eligible, not yet claimed.
+
+## 2026-12-01
+- Published the Grameenphone Academy six-certificates post on LinkedIn (Career Launchpad, Acing Aptitude Tests, Corporate Presentation Skills, Art of Communication, Smart CV, LinkedIn 101), live 19:08.
+- Had two short videos made from his photo: one of him dancing on his hands and one of him asleep with a bubble on his nose (10 seconds each).
+- Verified a third OpenTrain role as Bangladesh-eligible (Language Expert, Bengali, up to $15/hr); two other OpenTrain roles ruled out because they require a short AI interview.
