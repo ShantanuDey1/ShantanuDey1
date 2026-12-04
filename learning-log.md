@@ -19,3 +19,12 @@
 - Created a public repo, ascii-portrait, and enabled GitHub Pages; the site is live at shantanudey1.github.io/ascii-portrait and renders an animated ASCII portrait with a Sound toggle.
 - Job search: added 67 new tracker rows (749 total), vetted a new board, Humans Wanted, and confirmed all 8 Claru roles were delisted from MiniRecruit.
 - Received Friday's LinkedIn draft on n8n automation early; it is not yet approved.
+
+## 2026-12-03
+- Refreshed the ALHarih Software Engineering Intern application (still open, apply by 9 Dec, 315 applicants) and delivered it for approval; vetted the DigiNo job board (1,067 roles) and added it to the daily job checks; delivered the Week 1 annotation training plan (Simplilearn NLP, Fri/Sun/Tue 15:00–16:00).
+- Job checks: 0 applications, 8 new listed-only tracker rows (768 total). WhatsApp was disconnected in the afternoon, so the 14:41 and 18:41 job checks did not run.
+
+## 2026-12-04
+- Received German Lesson 4 as a catch-up (basic sentence structure and asking questions; 8 new words: wer, was, wo, wann, wie, warum, die Frage, die Antwort).
+- Worked on the Vasha website background: video generation is unavailable for this account, so a still emerald Bloom-style wallpaper was delivered instead.
+- Re-checked the ALHarih Software Engineering Intern role: still hiring, 319 applicants, apply by 9 Dec; still awaiting his go-ahead.
