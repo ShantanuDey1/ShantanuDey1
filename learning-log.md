@@ -28,3 +28,8 @@
 - Received German Lesson 4 as a catch-up (basic sentence structure and asking questions; 8 new words: wer, was, wo, wann, wie, warum, die Frage, die Antwort).
 - Worked on the Vasha website background: video generation is unavailable for this account, so a still emerald Bloom-style wallpaper was delivered instead.
 - Re-checked the ALHarih Software Engineering Intern role: still hiring, 319 applicants, apply by 9 Dec; still awaiting his go-ahead.
+
+## 2026-12-05
+- Requested the full LinkedIn data archive for his account after learning LinkedIn is removing connections' email addresses, companies and job titles from exports (request pending; email expected when ready). The removal is already live on LinkedIn's download page.
+- Set a new Vasha naming preference: a fully Bengali name relating to language, possibly two Bengali words combined. Received the CSS-animated version of the Vasha Bloom background (48s breathing zoom, drifting mint light); still to choose: use as-is, tweak timing, or keep the still.
+- Paused German lessons for a while; no Lesson 6 until he resumes. Job checks: 0 applications, 192 new listed-only tracker rows (1,038 total); vetted and added OpenTrain's data-annotation page as a daily source.
