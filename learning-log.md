@@ -37,3 +37,4 @@
 ## 2026-12-06
 - Reposted Shahidul Islam Sahen's Bangla LinkedIn post on CSE in the AI era with his own thoughts and 8 hashtags; posted and live. Asked Muse to apply to the AIRC Student Researcher (AI & ML) role, not submitted, the portal needs his own applicant account first.
 - Job checks: 0 applications, 136 new listed-only tracker rows (1,174 total); vetted and added aiworkcentral.com/jobs as a daily source. Built an organised Excel of the job tracker (1,174 roles, 5 tabs) at his request.
+- Filled in his GitHub profile at his request: expanded the profile README (Double Zero, Ashforge, n8n automation work, Green Campus 2nd Place), set repo descriptions, topics and website links, and pinned ascii-portrait.
