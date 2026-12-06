@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <rect width="1200" height="260" fill="#0A0F0A"/>
+  <rect x="40" y="30" width="1120" height="200" rx="12" fill="#111A12" stroke="#1F3A24"/>
+  <circle cx="68" cy="56" r="6" fill="#FF5F56"/>
+  <circle cx="90" cy="56" r="6" fill="#FFBD2E"/>
+  <circle cx="112" cy="56" r="6" fill="#27C93F"/>
+  <text x="140" y="61" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="13" fill="#5C8A6A">profile.sh</text>
+  <text x="70" y="115" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" fill="#8B949E">$ whoami</text>
+  <text x="70" y="168" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="46" font-weight="700" fill="#00E676">Shantanu Dey</text>
+  <text x="70" y="205" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" fill="#E6EDF3">CSE @ North South University · Dhaka · building toward AI engineering</text>
+  <rect x="410" y="136" width="18" height="34" fill="#00E676">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
