@@ -33,3 +33,7 @@
 - Requested the full LinkedIn data archive for his account after learning LinkedIn is removing connections' email addresses, companies and job titles from exports (request pending; email expected when ready). The removal is already live on LinkedIn's download page.
 - Set a new Vasha naming preference: a fully Bengali name relating to language, possibly two Bengali words combined. Received the CSS-animated version of the Vasha Bloom background (48s breathing zoom, drifting mint light); still to choose: use as-is, tweak timing, or keep the still.
 - Paused German lessons for a while; no Lesson 6 until he resumes. Job checks: 0 applications, 192 new listed-only tracker rows (1,038 total); vetted and added OpenTrain's data-annotation page as a daily source.
+
+## 2026-12-06
+- Reposted Shahidul Islam Sahen's Bangla LinkedIn post on CSE in the AI era with his own thoughts and 8 hashtags; posted and live. Asked Muse to apply to the AIRC Student Researcher (AI & ML) role, not submitted, the portal needs his own applicant account first.
+- Job checks: 0 applications, 136 new listed-only tracker rows (1,174 total); vetted and added aiworkcentral.com/jobs as a daily source. Built an organised Excel of the job tracker (1,174 roles, 5 tabs) at his request.
