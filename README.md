@@ -16,11 +16,11 @@ CSE undergraduate at North South University, Dhaka, working toward becoming an A
 
 | Project | What it is | Links |
 |---|---|---|
-| **ZenType** | Typing test app with a calm coffee-shop feel, in English and Bengali | [Repo](https://github.com/ShantanuDey1/Vibe-coding) |
+| **ZenType** | Typing test app with a calm coffee-shop feel, in English and Bengali | [Repo](https://github.com/ShantanuDey1/ZenType) |
 | **Double Zero** | E-commerce storefront for Bangladesh with bKash and cash-on-delivery checkout | [Live site](https://doublezero.com.bd) |
-| **Ashforge** | E-commerce platform for gym clothing, built with React and Firebase (prototype) | [ADD LINK] |
-| **Algae Panel** | Bio-panels for urban buildings in Bangladesh | [ADD LINK] |
-| **n8n automation** | IoT data aggregator with AI reporting, plus an autonomous freelance client onboarding workflow | [ADD LINK] |
+| **Ashforge** | E-commerce platform for gym clothing, built with React and Firebase (prototype) | n/a |
+| **Algae Panel** | Bio-panels for urban buildings in Bangladesh | n/a |
+| **n8n automation** | IoT data aggregator with AI reporting, plus an autonomous freelance client onboarding workflow | n/a |
 | **Number Guessing Game** | Small guessing game in C | [Repo](https://github.com/ShantanuDey1/Number-Guessing-Game) |
 
 ## `> cat achievements.txt`
@@ -43,8 +43,7 @@ AI/ML, working through Apna College's PRIME 3.0 AI/ML Batch.
 
 <p>
   <a href="https://www.linkedin.com/in/its-shantanu-dey"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:YOUR_EMAIL_HERE"><img src="https://img.shields.io/badge/Email-22C55E?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"></a>
-  <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-111A12?style=for-the-badge&logo=vercel&logoColor=22C55E" alt="Portfolio"></a>
+  <!-- add Email and Portfolio badges here once you have real links -->
 </p>
 
 <sub>$ exit 0</sub>
