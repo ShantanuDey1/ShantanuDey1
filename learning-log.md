@@ -38,3 +38,8 @@
 - Reposted Shahidul Islam Sahen's Bangla LinkedIn post on CSE in the AI era with his own thoughts and 8 hashtags; posted and live. Asked Muse to apply to the AIRC Student Researcher (AI & ML) role, not submitted, the portal needs his own applicant account first.
 - Job checks: 0 applications, 136 new listed-only tracker rows (1,174 total); vetted and added aiworkcentral.com/jobs as a daily source. Built an organised Excel of the job tracker (1,174 roles, 5 tabs) at his request.
 - Filled in his GitHub profile at his request: expanded the profile README (Double Zero, Ashforge, n8n automation work, Green Campus 2nd Place), set repo descriptions, topics and website links, and pinned ascii-portrait.
+
+## 2026-12-07
+- Applied himself to the AIRC Student Researcher (AI & ML) role; merged two pull requests on his own repos (input-validation fix in Number-Guessing-Game, meta description in ZenType) and unlocked GitHub achievements (YOLO, Pull Shark; Quickdraw expected from the fast second merge).
+- Rebuilt the Bashundhara female-tutor list with the latest posts: 1 new full match (Tuition Terminal Job 90603, Class 9 Bangla Medium, 4,000 BDT, posted 6 Dec); approved the ZenType LinkedIn draft for Fri 11 Dec 19:00.
+- Job checks: 0 applications, 42 new listed-only tracker rows (1,231 total); the Alignerr Bengali Language Expert role stays blocked by US-issued-ID verification.
