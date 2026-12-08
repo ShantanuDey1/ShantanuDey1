@@ -43,3 +43,8 @@
 - Applied himself to the AIRC Student Researcher (AI & ML) role; merged two pull requests on his own repos (input-validation fix in Number-Guessing-Game, meta description in ZenType) and unlocked GitHub achievements (YOLO, Pull Shark; Quickdraw expected from the fast second merge).
 - Rebuilt the Bashundhara female-tutor list with the latest posts: 1 new full match (Tuition Terminal Job 90603, Class 9 Bangla Medium, 4,000 BDT, posted 6 Dec); approved the ZenType LinkedIn draft for Fri 11 Dec 19:00.
 - Job checks: 0 applications, 42 new listed-only tracker rows (1,231 total); the Alignerr Bengali Language Expert role stays blocked by US-issued-ID verification.
+
+## 2026-12-08
+- Had lab practice at NSU today and paused Apna College study until 31 Dec 2026 at his own request (no session today; next lesson "Attributes & Methods" still pending, study resumes 1 Jan 2027). Simplilearn session 1 (15:00) had no start reported.
+- ALHarih Software Engineering Intern still open (322 applicants, apply by 9 Dec, onsite Mirpur 10); still awaiting his go-ahead.
+- Job checks: 0 applications, 28 new listed-only tracker rows (1,276 total); TERAC Kinyarwanda Language Expert marked closed; OneForma Bilingual Translation Quality Rater flagged as a candidate needing his own signup.
