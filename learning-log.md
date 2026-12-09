@@ -48,3 +48,8 @@
 - Had lab practice at NSU today and paused Apna College study until 31 Dec 2026 at his own request (no session today; next lesson "Attributes & Methods" still pending, study resumes 1 Jan 2027). Simplilearn session 1 (15:00) had no start reported.
 - ALHarih Software Engineering Intern still open (322 applicants, apply by 9 Dec, onsite Mirpur 10); still awaiting his go-ahead.
 - Job checks: 0 applications, 28 new listed-only tracker rows (1,276 total); TERAC Kinyarwanda Language Expert marked closed; OneForma Bilingual Translation Quality Rater flagged as a candidate needing his own signup.
+
+## 2026-12-09
+- Asked for the ALHarih Software Engineering Intern requirements instead of a go-ahead; the role closes today (9 Dec, 323 applicants) and still awaits his decision on applying and onsite work in Mirpur 10.
+- Received the first LinkedIn job-hunt agent approval batch (5 connection requests, 3 comments, Mugnee Junior Frontend Developer and Lighthouse Frontend Intern applications plus a UnyDesq lead); nothing executed yet — awaiting his approval.
+- Job checks: 0 applications, 69 new listed-only tracker rows (1,359 total); vetted and added annotation.academy as a daily job source.
