@@ -53,3 +53,8 @@
 - Asked for the ALHarih Software Engineering Intern requirements instead of a go-ahead; the role closes today (9 Dec, 323 applicants) and still awaits his decision on applying and onsite work in Mirpur 10.
 - Received the first LinkedIn job-hunt agent approval batch (5 connection requests, 3 comments, Mugnee Junior Frontend Developer and Lighthouse Frontend Intern applications plus a UnyDesq lead); nothing executed yet — awaiting his approval.
 - Job checks: 0 applications, 69 new listed-only tracker rows (1,359 total); vetted and added annotation.academy as a daily job source.
+
+## 2026-12-10
+- Approved the LinkedIn morning batch: the DoubleZero "ship before you feel ready" opinion post went live, Mazharul Mostafa accepted his connection request, and all 3 comments were posted. The 5 connection notes were blocked (over LinkedIn's 200-character limit) and the 3 job applications still await his OK to use CV-2 and his mobile number.
+- Verified the Mugnee, Lighthouse and CrackTech roles against their listings: Mugnee lists 2–3 years experience (deadline 11 Dec), Lighthouse lists age 22–27 and BSc in CSE (Bdjobs deadline 18 Dec), and CrackTech could not be re-found — his age bracket and application choice are still pending.
+- Job checks: 0 applications, 92 new listed-only tracker rows (1,488 total).
