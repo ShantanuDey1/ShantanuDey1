@@ -63,3 +63,8 @@
 - Clarified he vibe-codes and does not have enough web-design knowledge to be presented as a frontend developer, so the frontend internship drafts were dropped; searched for vibe-coder projects instead, prepared an honest Paralect AI Product Builder / Vibe-coder application draft (not submitted, awaiting his decision), and added three vibe-coding boards to the daily job checks.
 - Had an ethereal mushroom-swamp image and then an interactive 3D three.js scene made from a reference he shared: glowing mushrooms around dark rippling water, a lantern traveler with white companions in a boat, drag-to-look and tap-water ripples.
 - His approved ZenType LinkedIn post went live at 19:00. Job checks: 0 applications, tracker 1,582 rows.
+
+## 2026-12-12
+- Approved and completed the Saturday LinkedIn batch: created the Featured section with DoubleZero and GitHub links, replied to Tanjim Hossain and Md Feroz Ahmed, posted 3 comments, and sent 5 connection requests (3 with personalized notes, 2 without).
+- Received a finals revision runway for the 22-28 Dec exams: Sun 13, Tue 15, Wed 16 (Victory Day holiday) and Fri 18 Dec as the main revision days; subject list and exam dates still to be slotted in.
+- Job checks: 0 applications, 71 new listed-only tracker rows (1,674 total); vetted and added TrainerGigs as a daily source. Apna study stays paused until 31 Dec.
