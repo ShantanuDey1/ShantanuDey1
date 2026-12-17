@@ -15,12 +15,50 @@ FONT = "font-family='Segoe UI,Helvetica,Arial,sans-serif'"
 MONO = "font-family='SFMono-Regular,Consolas,Liberation Mono,monospace'"
 
 def fetch_counts():
+    token = os.environ.get('GITHUB_TOKEN', '')
+    if token:
+        try:
+            return fetch_counts_graphql(token)
+        except Exception:
+            pass
+    return fetch_counts_html()
+
+def fetch_counts_graphql(token):
+    query = """query($login: String!) {
+      user(login: $login) {
+        contributionsCollection {
+          contributionCalendar {
+            weeks { contributionDays { date contributionCount } }
+          }
+        }
+      }
+    }"""
+    payload = json.dumps({'query': query, 'variables': {'login': USER}}).encode()
+    req = urllib.request.Request('https://api.github.com/graphql', data=payload,
+                                 headers={'Authorization': f'Bearer {token}',
+                                          'Content-Type': 'application/json',
+                                          'User-Agent': 'Mozilla/5.0'})
+    data = json.load(urllib.request.urlopen(req))
+    weeks = data['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
+    counts = {}
+    for w in weeks:
+        for d in w['contributionDays']:
+            counts[d['date']] = d['contributionCount']
+    if not counts:
+        raise ValueError('empty calendar')
+    return counts
+
+def fetch_counts_html():
     req = urllib.request.Request(f'https://github.com/users/{USER}/contributions',
                                  headers={'User-Agent': 'Mozilla/5.0'})
     h = urllib.request.urlopen(req).read().decode('utf-8', 'replace')
     cells = {}
-    for m in re.finditer(r'id="contribution-day-component-(\d+)-(\d+)"[^>]*data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="(\d)"', h):
-        cells[f"{m.group(1)}-{m.group(2)}"] = m.group(3)
+    for m in re.finditer(r'<td[^>]*>', h):
+        tag = m.group(0)
+        d = re.search(r'data-date="(\d{4}-\d{2}-\d{2})"', tag)
+        i = re.search(r'id="contribution-day-component-(\d+)-(\d+)"', tag)
+        if d and i:
+            cells[f"{i.group(1)}-{i.group(2)}"] = d.group(1)
     counts = {}
     for m in re.finditer(r'for="contribution-day-component-(\d+)-(\d+)"[^>]*>([^<]+)<', h):
         key = f"{m.group(1)}-{m.group(2)}"
