@@ -48,10 +48,10 @@
 - [learning-log](learning-log.md)
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/its-shantanu-dey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-linkedin-light.svg"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="210"></picture></a>
-  <a href="https://shantanudey1.github.io/shantanu-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-portfolio-light.svg"><img src="assets/link-portfolio.svg" alt="Portfolio" width="210"></picture></a>
-  <a href="https://github.com/ShantanuDey1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-github.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-github-light.svg"><img src="assets/link-github.svg" alt="GitHub" width="210"></picture></a>
-  <a href="mailto:shantanu.dey011@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg"><img src="assets/link-email.svg" alt="Email" width="210"></picture></a>
+  <a href="https://www.linkedin.com/in/its-shantanu-dey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-linkedin-light.svg"><img src="assets/link-linkedin.svg" alt="LinkedIn" width="198"></picture></a>
+  <a href="https://shantanudey1.github.io/shantanu-portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-portfolio-light.svg"><img src="assets/link-portfolio.svg" alt="Portfolio" width="198"></picture></a>
+  <a href="https://github.com/ShantanuDey1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-github.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-github-light.svg"><img src="assets/link-github.svg" alt="GitHub" width="198"></picture></a>
+  <a href="mailto:shantanu.dey011@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg"><img src="assets/link-email.svg" alt="Email" width="198"></picture></a>
 </p>
 
 <picture>
