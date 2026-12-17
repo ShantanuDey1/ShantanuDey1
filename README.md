@@ -1,49 +1,48 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner.svg" alt="Shantanu Dey, CSE undergraduate at North South University, building toward AI engineering">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img src="assets/header.svg" alt="Shantanu Dey, CSE undergraduate at North South University, building toward AI engineering" width="880">
 </picture>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=22C55E&center=true&vCenter=true&width=600&lines=Web+Developer;AI+Automation;Sustainability+Research" alt="Web Developer, AI Automation, Sustainability Research">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
+  <img src="assets/about.svg" alt="About: shipped 3D portfolio, ZenType live, ScamShield BD, Algae Panel finalist, n8n pipelines, CSE at North South University" width="880">
+</picture>
 
-## `> whoami`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img src="assets/stack.svg" alt="Stack: JavaScript, TypeScript, React, Python, C, HTML5, CSS3, Tailwind, Vite, Three.js, GSAP, n8n, Firebase, Supabase, Git, Vercel" width="880">
+</picture>
 
-CSE undergraduate at North South University, Dhaka, working toward becoming an AI engineer. I build web apps, AI automations, and sustainability research projects.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+  <img src="assets/stats.svg" alt="Stats: contributions, active days, longest streak, public repos" width="880">
+</picture>
 
-## `> ls projects/`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/streak.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
+  <img src="assets/streak.svg" alt="Contribution graph for the last year" width="880">
+</picture>
 
-| Project | What it is | Links |
-|---|---|---|
-| **ZenType** | Typing test app with a calm coffee-shop feel, in English and Bengali | [Repo](https://github.com/ShantanuDey1/ZenType) |
-| **Double Zero** | E-commerce storefront for Bangladesh with bKash and cash-on-delivery checkout | [Live site](https://doublezero.com.bd) |
-| **Ashforge** | E-commerce platform for gym clothing, built with React and Firebase (prototype) | n/a |
-| **Algae Panel** | Bio-panels for urban buildings in Bangladesh | n/a |
-| **n8n automation** | IoT data aggregator with AI reporting, plus an autonomous freelance client onboarding workflow | n/a |
-| **Number Guessing Game** | Small guessing game in C | [Repo](https://github.com/ShantanuDey1/Number-Guessing-Game) |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
+  <img src="assets/projects.svg" alt="Projects: ZenType, shantanu-portfolio, Number-Guessing-Game, learning-log" width="880">
+</picture>
 
-## `> cat achievements.txt`
+### Project links
 
-- 🏆 **Finalist**, Edupro Global Green Talent Awards 2026 (Algae Panel)
-- 🥈 **2nd Place**, Green Campus Initiative 2025 (Algae Panel)
+- [ZenType](https://github.com/ShantanuDey1/ZenType) · [live](https://shantanudey1.github.io/ZenType/)
+- [shantanu-portfolio](https://github.com/ShantanuDey1/shantanu-portfolio) · [live](https://shantanudey1.github.io/shantanu-portfolio/)
+- [Number-Guessing-Game](https://github.com/ShantanuDey1/Number-Guessing-Game)
+- [learning-log](learning-log.md)
 
-## `> learning --now`
-
-AI/ML, working through Apna College's PRIME 3.0 AI/ML Batch.
-
-## `> stack`
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,firebase,supabase,git&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, Tailwind, Firebase, Supabase, Git">
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
-</p>
-
-## `> connect`
-
-<p>
-  <a href="https://www.linkedin.com/in/its-shantanu-dey"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <!-- add Email and Portfolio badges here once you have real links -->
-</p>
-
-<sub>$ exit 0</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img src="assets/footer.svg" alt="LinkedIn its-shantanu-dey, portfolio shantanudey1.github.io, email shantanu.dey011@gmail.com" width="880">
+</picture>
