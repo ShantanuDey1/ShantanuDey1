@@ -8,9 +8,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ASSETS = os.path.join(ROOT, 'assets')
 
 DARK = dict(bg='#0d1117', ink='#e6edf3', muted='#8b949e',
-            levels=['#1d242e', '#0e4429', '#006d32', '#26a641', '#39d353'], accent='#39d353', line='#21262d')
+            levels=['#161b22', '#0e2a4d', '#1158a8', '#1f6feb', '#58a6ff'], accent='#58a6ff', line='#21262d')
 LIGHT = dict(bg='#ffffff', ink='#1f2328', muted='#59636e',
-             levels=['#ebedf0', '#9be9a8', '#40c463', '#30a14e', '#216e39'], accent='#216e39', line='#d1d9e0')
+             levels=['#ebedf0', '#b6d7ff', '#6cb2f5', '#2f81f7', '#0969da'], accent='#0969da', line='#d1d9e0')
 FONT = "font-family='Segoe UI,Helvetica,Arial,sans-serif'"
 MONO = "font-family='SFMono-Regular,Consolas,Liberation Mono,monospace'"
 
