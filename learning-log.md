@@ -108,3 +108,9 @@
 - NSU lab finals day: prepared for the CSE231L demo, report and viva with a Lab 6 multiplexer/decoder cram (function-by-MUX inputs, 74151/74138 pinouts, power-enable-select-data fault order), and completed the Group 9 Lab 5 cover (Binary Arithmetic) with Lab 6-8 covers prepared.
 - CSE225L finals prep: worked through the creative tasks from all seven main files (BST, Graph, Queue, Stack, SortedType) in a compile-verified questions and solutions pack, covering patterns like traversing without changing the structure and checking IsEmpty before Top()/Dequeue().
 - Job checks: tracker 3,577 rows with 17 applications, 0 submitted today. Apna study stays paused until 31 Dec.
+
+## 2026-12-21
+- Submitted the CSE231L.15 Project Report on Canvas and prepared the CSE225L Music Playlist Manager project report covering its five data structures with diagrams and complexity notes, rebuilt in LaTeX for viva preparation.
+- Installed new motion and UI tooling: the astra-animation motion-graphics skill (12/12 tests passed), a Three.js cinematic scenes skill, and an unslop UI audit that flagged missing focus indicators in his portfolio.
+- Unlocked and explored the Solo Index library of 500 AI business playbooks, shortlisting automation-related ideas including Automation Error Translator, Demo Data Director and SaaS Kickoff Checklist Builder.
+- Job checks: tracker 3,668 rows with 17 applications, 0 submitted today; Inteople, RACO AI and Nabik AI held as Lane 2 apply-ready pending post-finals approval. Apna study stays paused until 31 Dec.
