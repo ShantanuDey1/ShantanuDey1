@@ -114,3 +114,8 @@
 - Installed new motion and UI tooling: the astra-animation motion-graphics skill (12/12 tests passed), a Three.js cinematic scenes skill, and an unslop UI audit that flagged missing focus indicators in his portfolio.
 - Unlocked and explored the Solo Index library of 500 AI business playbooks, shortlisting automation-related ideas including Automation Error Translator, Demo Data Director and SaaS Kickoff Checklist Builder.
 - Job checks: tracker 3,668 rows with 17 applications, 0 submitted today; Inteople, RACO AI and Nabik AI held as Lane 2 apply-ready pending post-finals approval. Apna study stays paused until 31 Dec.
+
+## 2026-12-22
+- Portfolio SEO Day 1: added sitemap.xml, robots.txt and Person/WebSite JSON-LD to his portfolio site, deployed and verified live; cleaned 27 stale hashed assets from the public portfolio repo and added a README explaining it is build output.
+- Rebuilt the portfolio project cards as an animated Wren Calder-style section (cards deal in from a stack, hover lift, drag with momentum and no spring-back) after rejecting the static first version; deployed live, with the reference riffle and percent-counter intro still to add.
+- CSE231 finals prep: worked through Error Detection in order (parity bit, Hamming (7,4) parity positions and syndrome, Hamming distance/dmin) with a 10-minute self-check sheet; practice problem still to finish. Installed MoviePy 2.1.2 for video editing. Job checks: tracker 3,912 rows with 17 applications, 0 submitted today. Apna study stays paused until 31 Dec.
