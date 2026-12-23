@@ -119,3 +119,8 @@
 - Portfolio SEO Day 1: added sitemap.xml, robots.txt and Person/WebSite JSON-LD to his portfolio site, deployed and verified live; cleaned 27 stale hashed assets from the public portfolio repo and added a README explaining it is build output.
 - Rebuilt the portfolio project cards as an animated Wren Calder-style section (cards deal in from a stack, hover lift, drag with momentum and no spring-back) after rejecting the static first version; deployed live, with the reference riffle and percent-counter intro still to add.
 - CSE231 finals prep: worked through Error Detection in order (parity bit, Hamming (7,4) parity positions and syndrome, Hamming distance/dmin) with a 10-minute self-check sheet; practice problem still to finish. Installed MoviePy 2.1.2 for video editing. Job checks: tracker 3,912 rows with 17 applications, 0 submitted today. Apna study stays paused until 31 Dec.
+
+## 2026-12-23
+- Portfolio SEO Day 2: deployed a title with NSU/Dhaka and a static crawler fallback, verified the site in Google Search Console and Bing Webmaster Tools with sitemaps submitted, and set the GitHub profile Website field to the portfolio; indexing is still pending on both engines.
+- Built an action-spiral portfolio redesign prototype (a glass spine with project cards spiralling around it on scroll) and iterated it through redesign rounds checked with desktop and phone screenshots; prototype only, not deployed.
+- Job checks: tracker 4,105 rows with 17 applications, 0 submitted today. Apna study stays paused until 31 Dec.
