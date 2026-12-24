@@ -124,3 +124,8 @@
 - Portfolio SEO Day 2: deployed a title with NSU/Dhaka and a static crawler fallback, verified the site in Google Search Console and Bing Webmaster Tools with sitemaps submitted, and set the GitHub profile Website field to the portfolio; indexing is still pending on both engines.
 - Built an action-spiral portfolio redesign prototype (a glass spine with project cards spiralling around it on scroll) and iterated it through redesign rounds checked with desktop and phone screenshots; prototype only, not deployed.
 - Job checks: tracker 4,105 rows with 17 applications, 0 submitted today. Apna study stays paused until 31 Dec.
+
+## 2026-12-24
+- Portfolio SEO Day 3: Google indexed his portfolio site; approved an IndexNow setup and owned-link pass, with the homepage and sitemap submitted via IndexNow and the portfolio added to his LinkedIn contact info.
+- ZenType: directed implementation of its previously unimplemented Practice, Leaderboard, Profile and Settings buttons (deployed and live-verified), then approved a round of UI fixes from Gemini and Claude reviews.
+- Job checks: tracker 4,168 rows with 17 marked Yes, 0 submitted today. Apna study stays paused until 31 Dec.
