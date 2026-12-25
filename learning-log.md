@@ -129,3 +129,8 @@
 - Portfolio SEO Day 3: Google indexed his portfolio site; approved an IndexNow setup and owned-link pass, with the homepage and sitemap submitted via IndexNow and the portfolio added to his LinkedIn contact info.
 - ZenType: directed implementation of its previously unimplemented Practice, Leaderboard, Profile and Settings buttons (deployed and live-verified), then approved a round of UI fixes from Gemini and Claude reviews.
 - Job checks: tracker 4,168 rows with 17 marked Yes, 0 submitted today. Apna study stays paused until 31 Dec.
+
+## 2026-12-25
+- Portfolio updates deployed live: his supplied intro animation as a once-per-session intro, a live ZenType preview on Home, a native Dot World project section replacing the cards, and a lift-off footer after Contact; SEO name variations and Person/ProfilePage schema went live, and his GitHub bio, pinned repos and portfolio repo About link were fixed.
+- Explored sound-design tooling from a reel he shared: Earshot (base only), Real SFX and Openverse CC0 audio search set up and verified. CSE225 final assignment checklist prepared ahead of the 26 Dec deadline.
+- Job checks: tracker 4,247 rows with 17 marked Yes, 0 submitted today. Apna study stays paused until 31 Dec.
