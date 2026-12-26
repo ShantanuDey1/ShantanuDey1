@@ -134,3 +134,8 @@
 - Portfolio updates deployed live: his supplied intro animation as a once-per-session intro, a live ZenType preview on Home, a native Dot World project section replacing the cards, and a lift-off footer after Contact; SEO name variations and Person/ProfilePage schema went live, and his GitHub bio, pinned repos and portfolio repo About link were fixed.
 - Explored sound-design tooling from a reel he shared: Earshot (base only), Real SFX and Openverse CC0 audio search set up and verified. CSE225 final assignment checklist prepared ahead of the 26 Dec deadline.
 - Job checks: tracker 4,247 rows with 17 marked Yes, 0 submitted today. Apna study stays paused until 31 Dec.
+
+## 2026-12-26
+- Portfolio: audited the site and organized its code, restored the previous logo animation as the loading screen on every load, added desktop-blank guards, and replaced the home/sidebar SD mark with a transparent S. logo; reported live, with his desktop visual confirmation still pending. SEO Day 5 check: Google ranked the portfolio #1 for name+Dhaka and #2 for name+NSU, and Bing showed it indexed.
+- Reviewed Programming Hero's FORGE Product Intern role (BDT 15,000, on-site Mirpur DOHS, deadline 29 Dec) and prepared a ready pack; the apply-or-skip decision is parked until after the CSE225 final, with nothing submitted. Watched a 28:27 Bengali data-annotation tutorial and made notes, with pay and company identity still to verify in writing before any step.
+- Job checks: tracker 4,259 rows with 17 marked Yes, 0 submitted today. Apna study stays paused until 31 Dec.
