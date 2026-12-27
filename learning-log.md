@@ -139,3 +139,8 @@
 - Portfolio: audited the site and organized its code, restored the previous logo animation as the loading screen on every load, added desktop-blank guards, and replaced the home/sidebar SD mark with a transparent S. logo; reported live, with his desktop visual confirmation still pending. SEO Day 5 check: Google ranked the portfolio #1 for name+Dhaka and #2 for name+NSU, and Bing showed it indexed.
 - Reviewed Programming Hero's FORGE Product Intern role (BDT 15,000, on-site Mirpur DOHS, deadline 29 Dec) and prepared a ready pack; the apply-or-skip decision is parked until after the CSE225 final, with nothing submitted. Watched a 28:27 Bengali data-annotation tutorial and made notes, with pay and company identity still to verify in writing before any step.
 - Job checks: tracker 4,259 rows with 17 marked Yes, 0 submitted today. Apna study stays paused until 31 Dec.
+
+## 2026-12-27
+- CSE225 final prep: received a Sunday revision pack ahead of the Mon 28 Dec final, covering BST reconstruction and predecessor-delete, list/search complexity, doubly linked list and circular queue pointers, and stack/queue/recursion/graph traps, with a 12-question closed-book test and answer key.
+- Installed the 100x Engineer skill set (14 skills, MIT v0.2.0 beta) from a post he shared; its CLI tool was not installed, as the skill leaves that step to the owner. Portfolio audit Day 6 and SEO Day 6 checks ran with nothing implemented before the final.
+- Job checks: tracker 4,270 rows with 17 marked Yes, 0 submitted today. Apna study stays paused until 31 Dec.
