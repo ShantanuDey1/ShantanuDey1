@@ -144,3 +144,8 @@
 - CSE225 final prep: received a Sunday revision pack ahead of the Mon 28 Dec final, covering BST reconstruction and predecessor-delete, list/search complexity, doubly linked list and circular queue pointers, and stack/queue/recursion/graph traps, with a 12-question closed-book test and answer key.
 - Installed the 100x Engineer skill set (14 skills, MIT v0.2.0 beta) from a post he shared; its CLI tool was not installed, as the skill leaves that step to the owner. Portfolio audit Day 6 and SEO Day 6 checks ran with nothing implemented before the final.
 - Job checks: tracker 4,270 rows with 17 marked Yes, 0 submitted today. Apna study stays paused until 31 Dec.
+
+## 2026-12-28
+- CSE225 final day at NSU (16:20-17:50, NAC514), closing the Fall 2026 finals run.
+- Commissioned and reviewed coded Your Name animations: a 42-second boy-and-girl twilight piece, a first-40-seconds Sparkle recreation iterated to v4 after his feedback that the humans had to read instantly, and a 40-second subtitle-only whiteboard-marker motion-graphics video; verdicts still pending.
+- Approved installing RAEA 0.2.0 and learned its renders need a GPU machine, so the subtitle video was made with PIL/ffmpeg instead. Job checks: tracker 4,303 rows with 17 marked Yes, 0 submitted today. Apna study stays paused until 31 Dec.
