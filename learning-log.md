@@ -149,3 +149,9 @@
 - CSE225 final day at NSU (16:20-17:50, NAC514), closing the Fall 2026 finals run.
 - Commissioned and reviewed coded Your Name animations: a 42-second boy-and-girl twilight piece, a first-40-seconds Sparkle recreation iterated to v4 after his feedback that the humans had to read instantly, and a 40-second subtitle-only whiteboard-marker motion-graphics video; verdicts still pending.
 - Approved installing RAEA 0.2.0 and learned its renders need a GPU machine, so the subtitle video was made with PIL/ffmpeg instead. Job checks: tracker 4,303 rows with 17 marked Yes, 0 submitted today. Apna study stays paused until 31 Dec.
+
+## 2026-12-29
+- Checked the Kaggle "Name That LLM" competition page and confirmed the entry deadline is 6 Jan 2027 and final submission closes 14 Jan 2027 (UTC); joining is still pending his own login.
+- Worked on video caption checking with a screenshot-first review method (3 frames per second, analysis as a separate step); the reviewed clip's existing caption was judged correct unchanged.
+- Portfolio SEO Day 8: signed-in Google ranked the portfolio #1 for site/portfolio/ShantanuDey1 github queries, #2 for name+NSU and #4 for name+Dhaka, while Bing public results were still zero; asked for more keywords to rank for and kept the SEO check daily.
+- Job checks: tracker 4,355 rows with 17 marked Yes, 0 submitted today. Apna study stays paused until 31 Dec.
