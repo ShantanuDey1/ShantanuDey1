@@ -155,3 +155,8 @@
 - Worked on video caption checking with a screenshot-first review method (3 frames per second, analysis as a separate step); the reviewed clip's existing caption was judged correct unchanged.
 - Portfolio SEO Day 8: signed-in Google ranked the portfolio #1 for site/portfolio/ShantanuDey1 github queries, #2 for name+NSU and #4 for name+Dhaka, while Bing public results were still zero; asked for more keywords to rank for and kept the SEO check daily.
 - Job checks: tracker 4,355 rows with 17 marked Yes, 0 submitted today. Apna study stays paused until 31 Dec.
+
+## 2026-12-30
+- Approved a list-first tiered system for a free-alternatives catalog: Tier 0 listed, Tier 1 auto-checked and Tier 2 verified on official pages, with only Tier 2 counting toward verified milestones; target 500k listed with 50k verified as the first quality gate. The catalog reached 475 products and 221 alternative-map rows by the late-afternoon audit pass.
+- Set up Blood Browser v0.1.12 for research and scraping passes, keeping signed-in work in the cloud browser; a catalog site that closed the connection was treated as a block and that lane was stopped.
+- Portfolio SEO Day 9: the approved SEO title was verified live, Google rankings held at #1 for site/portfolio queries, #2 for name+NSU and #4 for name+Dhaka, and Bing public results were still zero. Apna study stays paused until 31 Dec.
